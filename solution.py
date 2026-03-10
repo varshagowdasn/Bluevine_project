@@ -70,7 +70,7 @@ def fetch_all_books(isbns: list[str]) -> dict:
         time.sleep(API_DELAY)
 
     with open(CACHE_FILE, "w") as f:
-        json.dump(raw, f)
+        json.dump(raw, f, indent=4)
     print(f"[INFO] Data saved to '{CACHE_FILE}'.")
     return raw
 
