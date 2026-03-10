@@ -1,1 +1,40 @@
 [INFO] Loaded 1001 ISBNs from 'books-isbns.txt'.
+[INFO] Found data for 805/1001 ISBNs.
+
+[INFO] DataFrame shape: (805, 10)  (rows=ISBNs with data, cols=fields)
+
+============================================================
+Q1  | Number of different books: 422
+Q2  | Book with most ISBNs: 'The Night Circus' (15 ISBNs)
+Q3  | Books without a Goodreads id: 179
+Q4  | Books with more than one author: 53
+Q5  | Number of books per publisher (top 20 shown):
+                    publisher  book_count
+                        Orbit          36
+                HarperCollins          30
+                      Voyager          25
+     HarperCollins Publishers          23
+                 Harper & Row          17
+                      Vintage          15
+      Oxford University Press          14
+                      Del Rey          10
+Random House Publishing Group           9
+                          Eos           8
+                       Putnam           8
+                 Warner Books           7
+             Ballantine Books           7
+                      Caedmon           7
+               Harper Voyager           6
+            Franklin Classics           6
+                 HarperTrophy           5
+                HarperVoyager           5
+       Penguin Books, Limited           5
+                 Bantam Books           4
+Q6  | Median number of pages: 337.0
+Q7  | Month with most published books: May (26 books)
+Q8  | Longest word: 'Autobiographical' (16 chars) — in book: 'Fates Worse Than Death'
+Q9  | Last published book: 'Warm Worlds and Otherwise' (2021)
+Q10 | Could not determine (no last_modified data).
+Q11 | Author with most titles: 'Robin Hobb' (38 titles)
+Q11 | Their second published book: 'Assassin's Apprentice'
+Q12 | Top (publisher, author) pair: ('Voyager', 'Robin Hobb') with 20 book(s)

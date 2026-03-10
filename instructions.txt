@@ -3,7 +3,7 @@ Bluevine Case Study – Instructions to run the project.
 Prerequisites: 
 Python 3.10+ is required.
 
-Be in the directory where .py and other files exists after unzipping the folder.
+Be in the directory where .py and other files exists after cloning the repository.
 --> create a virtual environment using below command :
       python -m venv virtual_env
 
@@ -43,12 +43,3 @@ data from the cache and completes in a few seconds without hitting the
 network.  Delete books_cache.json to force a fresh fetch.
 
 
-Notes / Assumptions documented in solution.py:
-1. "Different books" are identified by normalised title (lower-case,
-   stripped whitespace), as described in the assignment.
-2. Per-book questions (Q3–Q9, Q11, Q12) use the first ISBN row
-   encountered per unique title to avoid counting the same book twice.
-3. Publisher / author values are taken from the Open Library
-   "publishers" and "authors" arrays; a book can list multiple values
-   for each.
-4. As of now the filenames in .env is taken from same folder level
